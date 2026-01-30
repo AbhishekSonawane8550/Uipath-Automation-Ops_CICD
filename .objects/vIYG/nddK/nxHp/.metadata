@@ -1,0 +1,17 @@
+﻿{
+  "Name": "Home",
+  "Type": "Screen",
+  "Id": "nxHpmlVD_km8gL2dKa2TcQ",
+  "Reference": "bkKzfV0qykea8N_v3bxXYw/nxHpmlVD_km8gL2dKa2TcQ",
+  "ParentRef": "bkKzfV0qykea8N_v3bxXYw/nddKNFcnLUaVOYN2UDP8rg",
+  "Created": "2025-04-04T09:51:27.9537839Z",
+  "Updated": "2025-04-04T09:51:27.9537839Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=23.4.1.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=23.8.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.11.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=23.4.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

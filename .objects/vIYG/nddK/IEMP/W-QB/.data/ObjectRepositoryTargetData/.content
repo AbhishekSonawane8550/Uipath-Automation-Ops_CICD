@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="uRnqbZ77O0C6wFeOH_eu3w" Reference="xV5KVHstv0-fcV1vk2ZIEw/W-QBOC7WYUWixtWrpE_EbQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="https://uibank.uipath.com/loans" DesignTimeRectangle="1013, 730, 225, 61" DesignTimeScaleFactor="1.25" ElementType="Button" FuzzySelectorArgument="&lt;webctrl id='applyButton' tag='BUTTON' type='submit' class='btn  btn-blue-outline btn-xl' aaname='Apply For A Loan' check:innerText='Apply For A Loan' /&gt;" Guid="4ae557a1-5bec-4d61-8cdf-173558d39f53" ScopeSelectorArgument="&lt;html app='chrome.exe' title='UiBank' /&gt;" SearchSteps="FuzzySelector" Version="V2" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="b4146b8fcecfbebfa2ce950ec8db052e.png" xmlns="">0_afh5U3qy0yCsyoo_PnYHw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
